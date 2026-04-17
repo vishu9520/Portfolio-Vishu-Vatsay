@@ -9,9 +9,9 @@ function Footer() {
   ];
 
   const socialLinks = [
-  { icon: "🐙", href: 'https://github.com/milapgrover', label: 'GitHub' },
-  { icon: "💼", href: 'https://www.linkedin.com/in/milap-grover-8ab000250/', label: 'LinkedIn' },
-  { icon: "📧", href: 'mailto:milapgrover27@gmail.com', label: 'Email' },
+  { icon: "🐙", href: 'https://github.com/vishu9520', label: 'GitHub' },
+  { icon: "💼", href: 'https://www.linkedin.com/in/vishu-vatsay-009164241/', label: 'LinkedIn' },
+  { icon: "📧", href: 'mailto:vishusharma9520@gmail.com', label: 'Email' },
 ];
 
   const scrollToSection = (href) => {
@@ -33,9 +33,9 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           <div>
-            <span className="text-2xl font-bold gradient-text">Milap Grover</span>
+            <span className="text-2xl font-bold gradient-text">Vishu Vatsay</span>
             <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
-              Full Stack Developer specializing in Java, Spring Boot, and React. Building secure and scalable web applications.
+              Full Stack Developer specializing in Java, MERN Stack, React, and backend development. Passionate about building secure, scalable, and user-focused web applications.
             </p>
           </div>
 
@@ -80,7 +80,7 @@ function Footer() {
 
         <div className="pt-8 border-t border-border flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground">
-            © 2026 Milap Grover. All rights reserved.
+            © 2026 Vishu Vatsay. All rights reserved.
           </p>
           <div className="flex gap-6">
             <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">

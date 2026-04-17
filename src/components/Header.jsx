@@ -74,7 +74,7 @@ function Header() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5 }}
           >
-            Milap Grover
+            Vishu Vatsay
           </motion.a>
 
           <nav className="hidden md:flex items-center gap-8">

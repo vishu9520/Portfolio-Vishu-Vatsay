@@ -15,65 +15,99 @@ function HomePage() {
     { icon: "🧠", name: "JavaScript" },
   ],
   frontend: [
-    { icon: "🌐", name: "React" },
+    { icon: "🌐", name: "React.js" },
     { icon: "📄", name: "HTML" },
     { icon: "🎨", name: "CSS" },
   ],
   backend: [
-    { icon: "⚙️", name: "Spring Boot" },
+    { icon: "⚙️", name: "Node js" },
+    {icon:"🚂",name:"Express.js"},
+    {icon:"🔌",name:"Rest Api"}
   ],
   tools: [
     { icon: "🐙", name: "GitHub" },
     { icon: "🔧", name: "Postman" },
     { icon: "💻", name: "IntelliJ" },
     { icon: "📝", name: "VS Code" },
+    {icon:"🐳" ,name:"Docker"}
   ],
   database: [
     { icon: "🗄️", name: "MySQL" },
+    {icon:"🍃",name:"MongoDB"}
   ],
 };
 
   const projects = [
     {
-      title: 'Cricket Live Score Application',
-      description: 'A real-time cricket scoring application that provides live match updates, player statistics, and match analytics. Built with modern web technologies to deliver a seamless user experience.',
-      techStack: ['React', 'Spring Boot', 'MySQL', 'REST API'],
+      title: 'Pratishtha AI',
+      description: 'Developed a real-time AI/ML-based quality control system for aluminum wire rod production, achieving 95%+ prediction accuracy.',
+      techStack: ['Python', 'TensorFlow', 'Scikit-Learn', 'PLC','SCADA','Firebase'],
       features: [
-        'Real-time score updates and match statistics',
-        'Player performance tracking and analytics',
-        'Responsive design for mobile and desktop',
-        'Secure backend with Spring Boot',
-        'MySQL database for data persistence',
+        'Real-Time Quality Prediction – Predicts wire rod properties like UTS, elongation, and conductivity during production',
+        'AI-Driven Process Optimization – Uses machine learning models to optimize casting, rolling, and cooling parameters in real time.',
+        'Reverse Parameter Prediction – Suggests the best operational settings required to achieve desired product quality.',
+        'End-to-End Automation – Covers monitoring, prediction, optimization, and reporting within a single intelligent platform.',
       ],
-      githubLink: 'https://github.com/milapgrover',
+      githubLink: 'https://github.com/imankush10/nalco-deliverable',
     },
+    {
+      title: 'Property Listing Platform',
+      description: 'A property listing platform that allows users to search, explore, and manage residential and commercial properties with detailed listings, images, pricing, and location-based filters.',
+      techStack: ['EJS', 'Node.js', 'MongoDB', 'Express.js','Rest API','Bootstrap'],
+      features: [
+        'Detailed Property Listings – View images, descriptions, pricing, area, and property specifications.',
+        'User Authentication – Secure login and signup for buyers, sellers, and agents.',
+        'Add & Manage Properties – Users can list, edit, and manage their property postings.',
+        'Location-Based Filtering – Find properties based on city, locality, or nearby landmarks.',
+        'Image Upload Support – Property owners can upload multiple property images.'
+      ],
+      githubLink: 'https://github.com/vishu9520/ListingProperty',
+    },
+    {
+      title: 'MediaHub',
+      description: 'A full-stack media management platform that allows users to upload, organize, and stream videos, manage playlists, interact through comments and likes, and securely handle user authentication and content management.',
+      techStack: [ 'Node.js', 'MongoDB', 'Express.js','Rest API','Javascript'],
+      features: [
+        ' Built a scalable backend for a video hosting platform using Node.js, Express.js, MongoDB, and Mongoose.',
+        'Implemented core features such as user signup/login, video upload, likes, dislikes, comments, replies, subscriptions, and unsubscriptions.',
+        ' Developed secure authentication and authorization using JWT, bcrypt, access tokens, and refresh tokens.',
+        ' Followed standard backend architecture practices with RESTful APIs, database modeling, middleware integration, and secure session management.',
+        ' Designed the project to handle complete backend workflows for a modern video sharing platform with focus on scalability, security, and performance.'
+      ],
+      githubLink: 'https://github.com/vishu9520/Vishu_Backend',
+    },
+    {
+      title: 'ForecastForge Hub',
+      description: 'A weather forecasting platform that provides real-time weather updates, future forecasts, temperature trends, humidity, wind speed, and location-based weather insights through an interactive and user-friendly dashboard.',
+      techStack: [ 'React.js', 'Javascript', 'Rest API'],
+      features: [
+        '  Generated a user-friendly weather website from concept to launch, integrating 2+ external APIs to deliver real-time data to 100+ daily users.',
+        'Enhanced UX by dynamically updating backgrounds based on live weather conditions (sunny, cloudy, rainy), improving engagement for 500+ users.',
+                ],
+      githubLink: 'https://github.com/vishu9520/React-Mini-Project.git',
+    }
   ];
 
   const achievements = [
   {
     icon: "🏆",
-    title: "4-Star Java on HackerRank",
-    description: 'Achieved 4-star rating in Java programming on HackerRank, demonstrating strong problem-solving skills.',
+    title: "Winner-Smart India Hackathon 2024",
+    description: ' led AI/ML-based industrial optimization solution',
   },
   {
-    icon: "💻",
-    title: "350+ DSA Problems Solved",
-      description: 'Solved over 350 Data Structures and Algorithms problems across various platforms, showcasing algorithmic expertise.',
+    icon: "🥈",
+    title: " Second Prize– Project Exhibition (5th Semester) ",
+      description: 'AI IoT-Based Smart Irrigation System',
   },
   {
-    icon: "🥇",
-    title: "1st Prize - District Dancing",
-      description: 'Won first prize in district-level dancing competition, demonstrating creativity and performance skills.',
+    icon: "🥈",
+    title: "Second Prize– Innovation Mela (1st Year) ",
+      description: 'technology-driven problem-solving project.',
   },
   {
-  icon: "🥉",
-  title: '3rd Prize - State Dancing',
-  description: 'Secured third position in state-level dancing competition, competing against top performers.',
-},
-{
-  icon: "🎤",
-  title: '1st Prize - Speech Competition',
-  description: 'Won first prize in speech competition, showcasing excellent communication and public speaking abilities.',
+  icon: "💻",
+  title: 'Top 25 Teams -UPES Meta 4.0 Hackathon',
+  description: 'A smart system to reduce waiting time in university cafés through crowd monitoring.',
 }
 ];
 
@@ -82,19 +116,19 @@ function HomePage() {
       degree: 'Bachelor of Engineering in Computer Science',
       institution: 'Chandigarh University',
       period: '2022 - 2026',
-      score: 'CGPA: 7.19',
+      score: 'CGPA: 7.5',
     },
     {
       degree: 'Higher Secondary Education (CBSE - Class 12)',
-      institution: 'The Century Public School',
+      institution: 'Kendriya Vidyalaya Pubjab Line Meerut Cantt',
       period: '2020 - 2021',
-      score: 'Percentage: 87.4%',
+      score: 'Percentage: 80%',
     },
     {
       degree: 'Secondary Education (CBSE - Class 10)',
-      institution: 'The Delhi Public School',
-      period: '2019 - 2020',
-      score: 'Percentage: 90.5%',
+      institution: 'Kendriya Vidyalaya Pubjab Line Meerut Cantt',
+      period: '2021 - 2022',
+      score: 'Percentage: 80%',
     }
   ];
 
@@ -106,8 +140,8 @@ function HomePage() {
   return (
     <>
       <Helmet>
-        <title>Milap Grover - Full Stack Developer | Java & Spring Boot Specialist</title>
-        <meta name="description" content="Portfolio of Milap Grover, a passionate Full Stack Developer specializing in Java, Spring Boot, React, and building secure, scalable web applications." />
+        <title>Vishu Vatsay –Full Stack Developer | MERN & Java Specialist</title>
+        <meta name="description" content="Portfolio of Vishu Vatsay, a passionate Full Stack Developer specializing in Java, MERN, React, and building secure, scalable web applications." />
       </Helmet>
 
       <div className="min-h-screen bg-background text-foreground selection:bg-primary/20">
@@ -131,7 +165,7 @@ function HomePage() {
               className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6"
               style={{ letterSpacing: '-0.02em' }}
             >
-              <span className="gradient-text">Milap Grover</span>
+              <span className="gradient-text">Vishu Vatsay</span>
             </motion.h1>
 
             <motion.p
@@ -140,7 +174,7 @@ function HomePage() {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="text-xl md:text-2xl font-semibold text-foreground mb-4"
             >
-              Full Stack Developer | Java & Spring Boot Specialist
+              Full Stack Developer | MERN & Java Specialist
             </motion.p>
 
             <motion.p
@@ -205,14 +239,14 @@ function HomePage() {
               className="glass-card rounded-2xl p-8 md:p-12 max-w-4xl mx-auto"
             >
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                I am a passionate Full Stack Developer with expertise in <span className="text-primary font-semibold">Java</span>, <span className="text-primary font-semibold">Spring Boot</span>, <span className="text-primary font-semibold">SQL</span>, and <span className="text-primary font-semibold">React</span>. My journey in software development is driven by a strong foundation in Data Structures and Algorithms, having solved over 350 problems across various platforms.
+               Hi, I'm Vishu Vatsay, a Computer Science student at Chandigarh University with a strong interest in <span className="text-primary font-semibold">Java</span>, <span className="text-primary font-semibold"> Full Stack development</span> , SQL, and problem-solving.  My journey in software development is driven by a strong foundation in Data Structures and Algorithms, having solved over 350 problems across various platforms.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                I specialize in building secure, scalable, and efficient web applications that solve real-world problems. My technical skills are complemented by strong problem-solving abilities and a commitment to writing clean, maintainable code.
+                I enjoy building scalable and impactful solutions that combine technology with real-world applications. My experience includes developing MERN stack applications, backend systems, IoT solutions, and software projects.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Beyond coding, I believe in continuous learning and staying updated with the latest technologies. I am always eager to take on new challenges and contribute to innovative projects that make a difference.
-              </p>
+                I have participated in national-level hackathons, project exhibitions, and technical competitions, including being part of the winning team at Smart India Hackathon 2024. </p>
+                
             </motion.div>
           </div>
         </section>
@@ -433,7 +467,7 @@ function HomePage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
               <motion.a
-                href="mailto:milapgrover27@gmail.com"
+                href="mailto:vishusharma9520@gmail.com"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -445,12 +479,12 @@ function HomePage() {
                 </div>
                 <div className="text-center">
                   <span className="text-sm font-semibold text-foreground block mb-1">Email</span>
-                  <span className="text-sm text-muted-foreground break-all">milapgrover27@gmail.com</span>
+                  <span className="text-sm text-muted-foreground break-all">vishusharma9520@gmail.com</span>
                 </div>
               </motion.a>
 
               <motion.a
-                href="tel:+918053184230"
+                href="tel:+916396753751"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -462,12 +496,12 @@ function HomePage() {
                 </div>
                 <div className="text-center">
                   <span className="text-sm font-semibold text-foreground block mb-1">Phone</span>
-                  <span className="text-sm text-muted-foreground">+91-8053184230</span>
+                  <span className="text-sm text-muted-foreground">+91-6396753751</span>
                 </div>
               </motion.a>
 
               <motion.a
-                href="https://www.linkedin.com/in/milap-grover-8ab000250/"
+                href="https://www.linkedin.com/in/vishu-vatsay-009164241/"
                 target="_blank"
                 rel="noopener noreferrer"
                 initial={{ opacity: 0, y: 20 }}
@@ -486,7 +520,7 @@ function HomePage() {
               </motion.a>
 
               <motion.a
-                href="https://github.com/milapgrover"
+                href="https://github.com/vishu9520"
                 target="_blank"
                 rel="noopener noreferrer"
                 initial={{ opacity: 0, y: 20 }}
